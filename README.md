@@ -2,7 +2,7 @@
 
 Data and code for the paper by Cass R. Sunstein, Micha A. Kaiser, Piotr Lipinski and Lucia A. Reisch.
 
-Pre-registration and survey materials: <https://osf.io/ev5w8>
+Pre-registration: <https://osf.io/ev5w8>
 
 ## Contents
 
@@ -35,6 +35,8 @@ The survey data were collected by YouGov between 18 and 25 May 2026. `merged_dat
 - `PRICE1x_euros` to `PRICE8x_euros`: recalled prices in euros (7.47 DKK, 0.86 GBP and 1.16 USD per euro)
 
 The open-text comment field at the end of the survey has been removed. All other variables are as delivered.
+
+`analysis.do` drops respondents with missing (494) or implausible (above 30; 17) years of education, which leaves the 6,046 respondents reported in Table A1.
 
 The product categories are numbered 1 meat, 2 eggs, 3 milk, 4 fur, 5 leather, 6 cosmetics, 7 pet food, 8 over-the-counter medicine.
 
