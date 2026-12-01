@@ -9,7 +9,9 @@ Pre-registration and survey materials: <https://osf.io/ev5w8>
 | File | Description |
 |---|---|
 | `data/merged_data.dta` | Survey data, pooled over the six countries (Denmark, France, Germany, Netherlands, UK, US). One row per respondent, 6,557 respondents. |
-| `data/buying_frequencies.xlsx` | Purchase frequencies per buyer and year by country and product category, with sources. |
+| `data/buying_frequencies.xlsx` | Purchase frequencies per buyer and year by country and product category, with sources (Online Resource 2). |
+| `data/pilots/` | Data from the four pilot studies (Appendix B). |
+| `survey/survey_instrument_UK.docx` | Full survey instrument, UK version as scripted by YouGov (Online Resource 1). |
 | `analysis.do` | Stata code for the tables and figures, and for the inputs to the welfare calculation. |
 | `welfare_figures.py` | Python code for the welfare calculation (Section 5.4). |
 
@@ -35,6 +37,26 @@ The survey data were collected by YouGov between 18 and 25 May 2026. `merged_dat
 The open-text comment field at the end of the survey has been removed. All other variables are as delivered.
 
 The product categories are numbered 1 meat, 2 eggs, 3 milk, 4 fur, 5 leather, 6 cosmetics, 7 pet food, 8 over-the-counter medicine.
+
+## Pilot studies
+
+The four pilots described in Appendix B were run on Prolific in March 2026, using Qualtrics.
+
+| File in `data/pilots/` | Pilot | Date | Responses | Content |
+|---|---|---|---|---|
+| `pilot1_incen_01.csv` | 1 | 11 March | 129 | Incentivised, £0–£1 range |
+| `pilot1_incen_05.csv` | 1 | 11 March | 133 | Incentivised, £0–£5 range |
+| `pilot1_noincen_01.csv` | 1 | 11 March | 129 | Hypothetical, £0–£1 range |
+| `pilot1_noincen_05.csv` | 1 | 11 March | 133 | Hypothetical, £0–£5 range |
+| `pilot2.sav` | 2 | 23 March | 126 | Valuation as a percentage of the recalled price, eight product categories |
+| `pilot3_scale.sav` | 3 | 24 March | 149 | Scale development, seven items |
+| `pilot4_scale.sav` | 4 | 25 March | 152 | Scale development, eight items |
+
+In pilot 1, valuations (`WTP*`, `WTPn*`) are in pence. About half of the respondents in each file answered the information-preference items (`Q4.2_1` to `Q4.2_6`) before the valuation questions; the others did not see them. In `pilot1_noincen_05.csv` the columns `EPVQ_4` and `EPVQ_5` correspond to `EPVQ_5` and `EPVQ_6` in the other three files.
+
+The CSV files are Qualtrics exports: row 1 holds the variable names, row 2 the question text, row 3 the Qualtrics import ids, and the responses start in row 4. In the `.sav` files, variable labels are cut at 256 characters; `codebook.csv` lists the full question text and the value labels for these three files.
+
+IP address, geolocation, Qualtrics response id, Prolific id and the open-text comment field at the end of the survey have been removed from all pilot files. All other variables are as exported.
 
 ## Output
 
